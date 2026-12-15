@@ -1,7 +1,7 @@
 import { notifyManager } from "./notifyManager.js";
 import { QueryObserver } from "./queryObserver.js";
 import { Subscribable } from "./subscribable.js";
-import { replaceEqualDeep, shallowEqualObjects } from "./utils.js";
+import { replaceEqualDeep, shallowEqualObjects, shouldThrowError } from "./utils.js";
 // src/queriesObserver.ts
 /**
 * Returns the items of `array1` that are not in `array2`.
@@ -207,7 +207,8 @@ var QueriesObserver = class extends Subscribable {
 	}
 	#shouldSkipCombine() {
 		return !this.#options?.combine || this.#observers.some((observer, index) => {
-			return observer.options.suspense && this.#result[index]?.data === void 0;
+			const result = this.#result[index];
+			return observer.options.suspense && result?.data === void 0 || !!result?.isError && !result.isFetching && shouldThrowError(observer.options.throwOnError, [result.error, observer.getCurrentQuery()]);
 		});
 	}
 	#findMatchingObservers(queries) {

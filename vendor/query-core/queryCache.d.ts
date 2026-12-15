@@ -1,2 +1,2 @@
-import { b as QueryCacheNotifyEvent, v as QueryCache, x as QueryStore, y as QueryCacheConfig } from "./hydration-DArUEfp7.js";
+import { b as QueryCacheNotifyEvent, v as QueryCache, x as QueryStore, y as QueryCacheConfig } from "./hydration-DLVsceuB.js";
 export { QueryCache, QueryCacheConfig, QueryCacheNotifyEvent, QueryStore };

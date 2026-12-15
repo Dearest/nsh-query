@@ -1,4 +1,4 @@
-import { $ as InfiniteData, D as Query, F as DefaultError, G as FetchNextPageOptions, K as FetchPreviousPageOptions, Kt as QueryKey, L as DefaultedInfiniteQueryObserverOptions, _ as QueryClient, ct as InfiniteQueryObserverResult, it as InfiniteQueryObserverOptions, j as QueryObserver } from "./hydration-DArUEfp7.js";
+import { $ as InfiniteData, D as Query, F as DefaultError, G as FetchNextPageOptions, K as FetchPreviousPageOptions, Kt as QueryKey, L as DefaultedInfiniteQueryObserverOptions, _ as QueryClient, ct as InfiniteQueryObserverResult, it as InfiniteQueryObserverOptions, j as QueryObserver } from "./hydration-DLVsceuB.js";
 import { t as Subscribable } from "./subscribable-D2lAzdDi.js";
 type InfiniteQueryObserverListener<TData, TError> = (result: InfiniteQueryObserverResult<TData, TError>) => void;
 /**

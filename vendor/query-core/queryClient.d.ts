@@ -1,2 +1,2 @@
-import { _ as QueryClient } from "./hydration-DArUEfp7.js";
+import { _ as QueryClient } from "./hydration-DLVsceuB.js";
 export { QueryClient };

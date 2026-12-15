@@ -1,2 +1,2 @@
-import { g as MutationObserver } from "./hydration-DArUEfp7.js";
+import { g as MutationObserver } from "./hydration-DLVsceuB.js";
 export { MutationObserver };
