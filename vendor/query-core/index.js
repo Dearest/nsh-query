@@ -4,7 +4,7 @@ import { defaultShouldDehydrateMutation, defaultShouldDehydrateQuery, dehydrate,
 import { InfiniteQueryObserver } from "./infiniteQueryObserver.js";
 import { MutationCache } from "./mutationCache.js";
 import { MutationObserver } from "./mutationObserver.js";
-import { defaultScheduler, notifyManager } from "./notifyManager.js";
+import { defaultScheduler, notifyManager, subscribeToSnapshot } from "./notifyManager.js";
 import { onlineManager } from "./onlineManager.js";
 import { QueriesObserver } from "./queriesObserver.js";
 import { QueryCache } from "./queryCache.js";
@@ -19,6 +19,6 @@ import { Query } from "./query.js";
 import { dataTagErrorSymbol, dataTagSymbol, unsetMarker } from "./types.js";
 // src/index.ts
 /* istanbul ignore file */
-export { CancelledError, InfiniteQueryObserver, Mutation, MutationCache, MutationObserver, QueriesObserver, Query, QueryCache, QueryClient, QueryObserver, dataTagErrorSymbol, dataTagSymbol, defaultScheduler, defaultShouldDehydrateMutation, defaultShouldDehydrateQuery, dehydrate, dehydrateQuery, environmentManager, streamedQuery as experimental_streamedQuery, focusManager, hashKey, hydrate, isCancelledError, isServer, keepPreviousData, matchMutation, matchQuery, noop, notifyManager, onlineManager, partialMatchKey, replaceEqualDeep, shouldThrowError, skipToken, timeoutManager, unsetMarker };
+export { CancelledError, InfiniteQueryObserver, Mutation, MutationCache, MutationObserver, QueriesObserver, Query, QueryCache, QueryClient, QueryObserver, dataTagErrorSymbol, dataTagSymbol, defaultScheduler, defaultShouldDehydrateMutation, defaultShouldDehydrateQuery, dehydrate, dehydrateQuery, environmentManager, streamedQuery as experimental_streamedQuery, focusManager, hashKey, hydrate, isCancelledError, isServer, keepPreviousData, matchMutation, matchQuery, noop, notifyManager, onlineManager, partialMatchKey, replaceEqualDeep, shouldThrowError, skipToken, subscribeToSnapshot, timeoutManager, unsetMarker };
 
 //# sourceMappingURL=index.js.map

@@ -138,4 +138,13 @@ export declare const notifyManager: {
    */
   readonly setScheduler: (fn: ScheduleFunction) => void;
 };
+/**
+ * Queues one snapshot notification per subscription until the notify manager flushes, so that
+ * all changes before the flush lead to one snapshot read. It follows `notifyManager.setScheduler`.
+ * @internal
+ * @param subscribe - Registers a listener with the cache.
+ * @param onStoreChange - Signals that the subscriber should read the latest snapshot.
+ * @returns A cleanup function that unsubscribes and skips any queued notification.
+ */
+export declare function subscribeToSnapshot(subscribe: (listener: () => void) => () => void, onStoreChange: () => void): () => void;
 //# sourceMappingURL=notifyManager.d.ts.map

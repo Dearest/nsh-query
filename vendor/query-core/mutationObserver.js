@@ -57,7 +57,7 @@ var MutationObserver = class extends Subscribable {
 	setOptions(options) {
 		const prevOptions = this.options;
 		this.options = this.#client.defaultMutationOptions(options);
-		if (!shallowEqualObjects(this.options, prevOptions)) this.#client.getMutationCache().notify({
+		if (prevOptions && !shallowEqualObjects(this.options, prevOptions)) this.#client.getMutationCache().notify({
 			type: "observerOptionsUpdated",
 			mutation: this.#currentMutation,
 			observer: this

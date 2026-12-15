@@ -1,4 +1,4 @@
-import { hashKey, matchQuery, notifyManager, partialMatchKey } from "../query-core/index.js";
+import { hashKey, matchQuery, partialMatchKey } from "../query-core/index.js";
 // src/createPersister.ts
 const PERSISTER_KEY_PREFIX = "tanstack-query";
 /**
@@ -71,7 +71,7 @@ function experimental_createQueryPersister({ storage, buster = "", maxAge = 864e
 					}
 					if (isExpiredOrBusted(persistedQuery)) await storage.removeItem(storageKey);
 					else {
-						if (afterRestoreMacroTask) notifyManager.schedule(() => afterRestoreMacroTask(persistedQuery));
+						if (afterRestoreMacroTask) setTimeout(() => afterRestoreMacroTask(persistedQuery), 0);
 						return persistedQuery.state.data;
 					}
 				}
@@ -134,9 +134,9 @@ function experimental_createQueryPersister({ storage, buster = "", maxAge = 864e
 			if (restoredData !== void 0) return Promise.resolve(restoredData);
 		}
 		const queryFnResult = await queryFn(ctx);
-		if (matchesFilter && storage != null) notifyManager.schedule(() => {
+		if (matchesFilter && storage != null) setTimeout(() => {
 			persistQuery(query);
-		});
+		}, 0);
 		return Promise.resolve(queryFnResult);
 	}
 	/**

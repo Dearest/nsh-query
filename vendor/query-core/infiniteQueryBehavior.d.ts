@@ -1,4 +1,4 @@
-import { $ as InfiniteData, O as QueryBehavior, ut as InfiniteQueryPageParamsOptions } from "./hydration-DArUEfp7.js";
+import { $ as InfiniteData, O as QueryBehavior, ut as InfiniteQueryPageParamsOptions } from "./hydration-DLVsceuB.js";
 /**
  * Creates the behavior that fetches the pages of an infinite query: the next or previous page for
  * `fetchNextPage`/`fetchPreviousPage`, or all pages again from the start on a refetch.

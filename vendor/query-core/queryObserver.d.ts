@@ -1,2 +1,2 @@
-import { j as QueryObserver } from "./hydration-DArUEfp7.js";
+import { j as QueryObserver } from "./hydration-DLVsceuB.js";
 export { QueryObserver };
